@@ -1,0 +1,129 @@
+
+
+body{
+    background-color:#6FBEB2;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+
+.container{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+
+}
+
+
+
+.card{
+
+    width:350px;
+    background-color:#A5E9DD;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+
+}
+
+
+
+.card h1{
+    text-align:center;
+    color:#006D77;
+    font-weight:bold;
+    margin-bottom:20px;
+
+}
+
+
+
+label{
+
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:bold;
+
+}
+
+
+
+input,
+select{
+
+    width:100%;
+    padding:10px;
+    border:1px solid gray;
+    border-radius:6px;
+    font-size:16px;
+    box-sizing:border-box;
+
+}
+
+
+
+.button-group{
+
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+
+}
+
+
+
+button{
+
+    width:48%;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+
+}
+
+
+
+.button-group button:first-child{
+
+    background-color:#28a745;
+
+}
+
+
+
+.button-group button:last-child{
+
+    background-color:#dc3545;
+
+}
+
+
+
+
+
+.result{
+
+    margin-top:25px;
+    text-align:center;
+
+}
+
+.result h3{
+
+    color:#006D77;
+    font-weight:bold;
+
+}
+
+.result p{
+    color:#006D77;
+    font-size:34px;
+    font-weight:bold;
+   
+}
